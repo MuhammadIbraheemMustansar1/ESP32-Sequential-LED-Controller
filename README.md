@@ -4,11 +4,11 @@
 This project demonstrates controlling four LEDs using the ESP32 DevKit V1. The LEDs perform a sequence of blinking patterns using four GPIO pins. The project introduces GPIO programming, timing control, sequential execution, and alternating LED patterns.
 
 # Objective
-Learn GPIO programming on the ESP32.
-Control multiple LEDs.
-Create sequential and alternating blink patterns.
-Practice embedded programming logic.
-Improve understanding of digital outputs.
+1.Learn GPIO programming on the ESP32.
+2. Control multiple LEDs.
+3. Create sequential and alternating blink patterns.
+4. Practice embedded programming logic.
+5. Improve understanding of digital outputs.
 # Components Used
 1. ESP32 DevKit V1
 2. 4 LEDs
@@ -17,9 +17,9 @@ Improve understanding of digital outputs.
 5. Jumper Wires
 6. USB Cable
 # Software Used
-Arduino IDE
-ESP32 Board Package
-Fritzing
+1. Arduino IDE
+2. ESP32 Board Package
+3. Fritzing
 # GPIO Connections
 # GPIO Pin	LED
 GPIO2	      LED 1
@@ -54,24 +54,24 @@ The ESP32 waits for 100 ms and repeats the complete sequence continuously.
 # Images
 
 <img width="1600" height="1200" alt="WhatsApp Image 2026-07-18 at 10 33 07 PM" src="https://github.com/user-attachments/assets/496cb432-3e60-4794-887c-203cef5b6356" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-07-18 at 10 39 15 PM" src="https://github.com/user-attachments/assets/f4e27919-0423-45a8-9936-d7557591795d" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-07-18 at 10 39 15 PM (1)" src="https://github.com/user-attachments/assets/f601e298-49f0-4d7d-982b-3bad37dd73bd" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-07-18 at 10 39 16 PM" src="https://github.com/user-attachments/assets/3a0df005-ba18-4a39-9626-bff6806a0ec9" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-07-18 at 10 39 16 PM (1)" src="https://github.com/user-attachments/assets/eb43c22c-559d-46e7-949d-1190534b6fc6" />
+<img width="706" height="397" alt="WhatsApp Image 2026-07-18 at 10 50 51 PM" src="https://github.com/user-attachments/assets/19927872-37a7-4299-812e-2d8bd9528045" />
+<img width="698" height="403" alt="WhatsApp Image 2026-07-18 at 10 50 52 PM" src="https://github.com/user-attachments/assets/91149c29-07e0-44c6-8e6c-eba5cf557c71" />
+<img width="720" height="394" alt="WhatsApp Image 2026-07-18 at 10 50 52 PM (1)" src="https://github.com/user-attachments/assets/e950f239-508d-4bd5-a02a-99439131b436" />
+<img width="713" height="390" alt="WhatsApp Image 2026-07-18 at 10 50 52 PM (2)" src="https://github.com/user-attachments/assets/4f47c44a-f610-4488-ac3b-e71b6f55a86e" />
 
 # Future Improvements
-Replace delay() with millis()
-Add push-button control
-Add Wi-Fi control
-Add Bluetooth control
-Create additional LED animations
+1. Replace delay() with millis()
+2. Add push-button control
+3. Add Wi-Fi control
+4. Add Bluetooth control
+5. Create additional LED animations
 # Skills Learned
-ESP32 Programming
-GPIO Control
-Digital Outputs
-LED Interfacing
-Embedded Programming
-Timing Control
+1. ESP32 Programming
+2. GPIO Control
+3. Digital Outputs
+4. LED Interfacing
+5. Embedded Programming
+6. Timing Control
 
 # Author
 Muhammad Ibraheem Mustansar
