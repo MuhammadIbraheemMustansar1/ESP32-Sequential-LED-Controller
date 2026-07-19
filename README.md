@@ -4,18 +4,18 @@
 This project demonstrates controlling four LEDs using the ESP32 DevKit V1. The LEDs perform a sequence of blinking patterns using four GPIO pins. The project introduces GPIO programming, timing control, sequential execution, and alternating LED patterns.
 
 # Objective
-1.Learn GPIO programming on the ESP32.
+1. Learn GPIO programming on the ESP32.
 2. Control multiple LEDs.
 3. Create sequential and alternating blink patterns.
 4. Practice embedded programming logic.
 5. Improve understanding of digital outputs.
 # Components Used
-1. ESP32 DevKit V1
-2. 4 LEDs
-3. 4 × 220 Ω Resistors
-4. 2 × Breadboard
-5. Jumper Wires
-6. USB Cable
+1.  ESP32 DevKit V1
+2.  4 LEDs
+3.  4 × 220 Ω Resistors
+4.  2 × Breadboard
+5.  Jumper Wires
+6.  USB Cable
 # Software Used
 1. Arduino IDE
 2. ESP32 Board Package
