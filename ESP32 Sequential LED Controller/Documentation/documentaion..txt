@@ -1,5 +1,5 @@
 # ESP32 Multi-LED Sequential and Alternating Blink Pattern
-Author: Ibraheem
+Author: Muhammad Ibraheem Mustansar
 Department: Electrical Engineering
 Project Type: Embedded Systems using ESP32
 1. Introduction
