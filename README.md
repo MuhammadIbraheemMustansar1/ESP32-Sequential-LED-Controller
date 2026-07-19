@@ -10,7 +10,7 @@ Create sequential and alternating blink patterns.
 Practice embedded programming logic.
 Improve understanding of digital outputs.
 # Components Used
-ESP32 DevKit V1
+ESP32 DevKit V1\n
 4 LEDs
 4 × 220 Ω Resistors
 2 × Breadboard
