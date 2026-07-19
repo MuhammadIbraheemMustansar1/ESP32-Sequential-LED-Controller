@@ -1,0 +1,150 @@
+# ESP32 Multi-LED Sequential and Alternating Blink Pattern
+Author: Ibraheem
+Department: Electrical Engineering
+Project Type: Embedded Systems using ESP32
+1. Introduction
+Embedded systems are electronic systems that combine hardware and software to perform specific tasks. The ESP32 is a powerful microcontroller with built-in Wi-Fi and Bluetooth, making it suitable for embedded and IoT applications.
+This project demonstrates how multiple LEDs can be controlled using the GPIO pins of the ESP32. Different blinking sequences are programmed to improve understanding of digital outputs, timing control, and embedded programming logic.
+2. Project Objective
+The objectives of this project are:
+Learn the basics of ESP32 programming.
+Understand GPIO pin configuration.
+Control multiple LEDs using digital outputs.
+Create sequential and alternating LED patterns.
+Improve programming logic using loops and delays.
+3. Components Used
+Component
+Quantity
+ESP32 DevKit V1
+1
+LEDs
+4
+220 Ω Resistors
+4
+Breadboard
+1
+Jumper Wires
+8
+USB Cable
+1
+4. Software Used
+Arduino IDE
+ESP32 Board Package
+Fritzing
+GitHub
+5. Circuit Connections
+ESP32 Pin
+Connected Component
+GPIO2
+LED 1
+GPIO4
+LED 2
+GPIO19
+LED 3
+GPIO23
+LED 4
+GND
+Common Ground
+6. Circuit Diagram
+Insert your Fritzing PNG image here.
+Figure 1: Circuit diagram of the ESP32 Multi-LED Pattern Project.
+7. Working Principle
+The ESP32 controls four LEDs according to a programmed sequence.
+Stage 1 – Sequential Blinking
+The LEDs connected to GPIO2, GPIO4, GPIO19, and GPIO23 blink one after another.
+Each LED remains ON for 100 milliseconds before turning OFF.
+Stage 2 – Alternating Blink (LED 1 & LED 2)
+The LEDs connected to GPIO2 and GPIO4 blink alternately.
+This alternating sequence is repeated two times using a delay of 100 milliseconds.
+Stage 3 – Alternating Blink (LED 3 & LED 4)
+The LEDs connected to GPIO19 and GPIO23 blink alternately.
+This alternating sequence is repeated two times using a delay of 50 milliseconds.
+Stage 4 – Loop
+After completing the sequence, the ESP32 waits for 100 milliseconds and repeats the entire process continuously.
+8. Flowchart
+Start
+      │
+Initialize GPIO Pins
+      │
+Blink LED1
+      │
+Blink LED2
+      │
+Blink LED3
+      │
+Blink LED4
+      │
+Alternate LED1 & LED2
+(2 Times)
+      │
+Alternate LED3 & LED4
+(2 Times)
+      │
+Delay (100 ms)
+      │
+Repeat Forever
+9. Source Code
+The complete Arduino program is available in the Code folder of this project repository.
+10. Output
+The project was successfully implemented on the ESP32.
+Observed output:
+LED 1 blinked.
+LED 2 blinked.
+LED 3 blinked.
+LED 4 blinked.
+LED 1 and LED 2 alternated twice.
+LED 3 and LED 4 alternated twice.
+The complete sequence repeated continuously.
+Insert photographs of your hardware setup here.
+11. Skills Learned
+Through this project, the following skills were developed:
+ESP32 programming
+GPIO configuration
+Digital output control
+LED interfacing
+Breadboard wiring
+Embedded programming logic
+Timing using delay()
+Sequential programming
+Circuit simulation using Fritzing
+Basic project documentation
+GitHub project organization
+12. Challenges Faced
+Some challenges encountered during the project included:
+Selecting the correct GPIO pins.
+Connecting LEDs with the correct polarity.
+Debugging the LED sequence logic.
+Understanding the effect of different delay values.
+Creating the circuit diagram using Fritzing.
+13. Solutions
+The challenges were resolved by:
+Verifying GPIO pin connections.
+Checking LED polarity before powering the circuit.
+Debugging the program step by step.
+Testing different timing values.
+Comparing the simulation with the physical hardware.
+14. Applications
+This project demonstrates concepts used in:
+Embedded Systems
+Industrial Automation
+Robotics
+Digital Electronics
+Indicator Systems
+Signal Controllers
+Educational Demonstrations
+15. Future Improvements
+Possible future improvements include:
+Replace delay() with millis() for non-blocking timing.
+Add push-button control.
+Control LEDs through Wi-Fi.
+Develop a mobile application for LED control.
+Implement PWM for brightness control.
+Add sensors to make the system interactive.
+16. Conclusion
+The project successfully demonstrated how multiple LEDs can be controlled using an ESP32 microcontroller. Sequential and alternating blinking patterns were implemented using GPIO programming and timing functions. The project strengthened practical knowledge of embedded systems, digital electronics, and programming logic while providing a solid foundation for more advanced ESP32 and automation projects.
+17. References
+ESP32 Official Documentation
+Arduino IDE Documentation
+Fritzing Software
+ESP32 GPIO Reference
+Personal project development and testing
