@@ -13,7 +13,7 @@ Control multiple LEDs using digital outputs.
 Create sequential and alternating LED patterns.
 Improve programming logic using loops and delays.
 3. Components Used
-Component
+# Component
 Quantity
 ESP32 DevKit V1
 1
