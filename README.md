@@ -10,12 +10,12 @@ Create sequential and alternating blink patterns.
 Practice embedded programming logic.
 Improve understanding of digital outputs.
 # Components Used
-ESP32 DevKit V1\n
-4 LEDs
-4 × 220 Ω Resistors
-2 × Breadboard
-Jumper Wires
-USB Cable
+1. ESP32 DevKit V1
+2. 4 LEDs
+3. 4 × 220 Ω Resistors
+4. 2 × Breadboard
+5. Jumper Wires
+6. USB Cable
 # Software Used
 Arduino IDE
 ESP32 Board Package
